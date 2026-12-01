@@ -88,23 +88,15 @@
 
   <section>
     <h2>写像の合成(composition)</h2>
-    <span style="font-size:80%;">
-    <p class="fragment">$X, Y, Z:$ 集合, $f, g:$ 写像</p>
+    <span style="font-size:90%;">
+    <p class="fragment">$X,\ Y,\ Z:$ 集合，$f,\ g:$ 写像</p>
     <span class="fragment">
       $$
     \begin{array}{ccccccc}
     && \small{f} && \small{g} & &\\
-    f:  & X & \rightarrow &Y & \rightarrow & Z &\\
-     & x & \mapsto &y & \mapsto & z &\\
-     & x & \mapsto &f(x) & \mapsto & g(y)&=g(f(x))\\
-    \end{array}
-      $$
-    </span>
-    <span class="fragment">
-      $$
-    \begin{array}{ccc}
-    g\circ f:  & X & \rightarrow  & Z\\
-     & x &  \mapsto & g(f(x))\\
+      & X & \rightarrow &Y & \rightarrow & Z &\\
+      & x & \mapsto &y & \mapsto & z &\\
+      & x & \mapsto &f(x) & \mapsto & g(y)&=g(f(x))\\
     \end{array}
       $$
     </span>
@@ -112,10 +104,10 @@
       $$(g\circ f)(x):=g(f(x))$$
     </span>
     <p class="fragment">
-      $g\circ f$を合成写像と呼ぶ．
+      $g\circ f$を<span style="color: yellow;">合成写像</span>と呼ぶ．
     </p>
     <p class="fragment">
-      $Y,\ Z$: が数の時，合成函数と呼ぶ．
+      $Y,\ Z$: が数の時，<span style="color: yellow;">合成函数</span>と呼ぶ．
     </p>
     </span>
   </section>
@@ -124,13 +116,13 @@
     <h2>合成函数の例</h2>
     <span style="font-size:70%;">
     <p class="fragment">$\mathbf{R}:$ 実数全体の集合</p>
-    <p class="fragment">$[-1, 1]=\{z \,|\, -1 \leq z \leq 1 \}$</p>
+    <p class="fragment">$[-1,\ 1]=\{z \,|\, -1 \leq z \leq 1 \}$</p>
     <p class="fragment">$f(x)=2x,\, g(y)=\sin y$</p>
     <span class="fragment">
       $$
     \begin{array}{ccccccc}
     && \small{f} && \small{g} &&\\
-    g\circ f:  & \mathbf{R} & \rightarrow &\mathbf{R} & \rightarrow & [-1, 1] &\\
+    g\circ f:  & \mathbf{R} & \rightarrow &\mathbf{R} & \rightarrow & [-1,\ 1] &\\
      & x & \mapsto & y & \mapsto & z &\\
      & x & \mapsto & 2x & \mapsto & \sin(y) &= \sin(2x)\\
     \end{array}
@@ -139,7 +131,7 @@
     <span class="fragment">
       $$
     \begin{array}{ccc}
-    g\circ f:  & X & \rightarrow  & [-1, 1]\\
+    g\circ f:  & X & \rightarrow  & [-1,\ 1]\\
      & x &  \mapsto & \sin(2x)\\
     \end{array}
       $$
@@ -185,26 +177,24 @@
 
   <section>
     <h2>直積集合</h2>
-    <div class="container">
       <ul>
         <li class="fragment">$X, Y$: 集合とする．</li>
         <li class="fragment">$X\times Y := \{(x,\ y)\ |\ x\in X, y\in Y\}$ を$X, Y$の<span style="color:yellow">直積集合</span>と呼ぶ．</li>
         <li class="fragment" style="font-size:80%;">$X^{2} := X\times X,\ X^{3} := X\times X\times X, \ldots$とする．</li>
         <dl>
           <dt class="fragment">例:</dt>
-          <dl  class="fragment" style="font-size:80%;">$\mathbf{R}^{2} = \{(x,\ y)\ |\ x\in \mathbf{R},\ y\in \mathbf{R}\}$</dl>
-          <dl  class="fragment" style="font-size:80%;">$\mathbf{R}^{3} = \{(x,\ y,\ z)\ |\ x\in \mathbf{R},\ y\in \mathbf{R},\ z\in \mathbf{R}\}$</dl>
+          <dl  class="fragment" style="font-size:80%;">$\mathbf{R}^{2} = \{(x,\ y)\ |\ x,\ y \in \mathbf{R}\}$</dl>
+          <dl  class="fragment" style="font-size:80%;">$\mathbf{R}^{3} = \{(x,\ y,\ z)\ |\ x,\ y,\ z \in \mathbf{R}\}$</dl>
           <dl  class="fragment" style="font-size:80%;">$\mathbf{R}^{n} = \{(x_{1},\ldots , x_{n})\ |\ x_{i}\in \mathbf{R},\ i=1, \ldots, n\}$</dl>
         </dl>
       </ul>
-    </div>
   </section>
   
   <section>
     <h2>多変数函数</h2>
-    <div class="container">
+    <span style="font-size:80%;">
       <ul>
-      <li class="fragment" style="font-size:80%;">
+      <li class="fragment">
         $$
     \begin{array}{cccc}
         f:  & \mathbf{R}^{2} & \rightarrow &\mathbf{R}\\
@@ -218,11 +208,11 @@
       & (x_{1},\ldots x_{n}) & \mapsto &z=f(x_{1},\ \ldots,\ x_{n})\\
     \end{array}
         $$ を<span style="color: yellow;">n変数函数</span>と呼ぶ</li>
-      <li class="fragment"><span style="color: yellow;">多変数函数</span>とも呼ばれる</li>
-      <li class="fragment"><span style="color: yellow;">「線形代数」</span>では多変数<span style="color: yellow;">一次函数</span>について</li>
-      <li class="fragment"><span style="color: yellow;">「解析学」</span>では多変数函数を扱う</li>
+      <li class="fragment">n変数函数は<span style="color: yellow;">多変数函数</span>とも呼ばれる</li>
+      <li class="fragment"><span style="color: yellow;">「線形代数」</span>では多変数<span style="color: yellow;">一次函数</span>について，</li>
+      <li class="fragment"><span style="color: yellow;">「解析学」</span>では基礎的な多変数函数を扱う</li>
       <li class="fragment"><span style="color: yellow;">生物資源科学は多変数函数の科学である</span></li>
-    </div>
+    </span>
   </section>
 
   <section>
@@ -232,7 +222,7 @@
       <li class="fragment"><span style="color: yellow;">size(w, h)</span> は2変数関数</li>
       <li class="fragment"><span style="color: yellow;">circle(x, y, d)</span> は3変数関数</li>
       <li class="fragment"><span style="color: yellow;">ellipse(x, y, w, h)</span> は4変数関数</li>
-      <li class="fragment"><span style="color: yellow;">setup(){}</span> や <span style="color: yellow;">draw(){}</span>は，関数へのオーバライド (override)</li>
+      <li class="fragment"><span style="color: yellow;">setup()</span> や <span style="color: yellow;">draw()</span>もProcessingの関数</li>
       <li class="fragment">第9章では自分で関数を定義する方法を学ぶ</li>
   </section>
   
@@ -446,6 +436,7 @@ void owl(int x, int y) {
 	    <div class="col">
 	      <ul>
 		<li class="fragment">関数owl()を用いることで，コードの見通しが良くなる．</li>
+		<li class="fragment">画面に表示するだけの場合，先頭の型は<span style="color:yellow;">void</span></li>
 		<li class="fragment">pushMatrix();</li>
 		<li class="fragment">translate(x, y);</li>
 		<li class="fragment">popMatrix();</li>
@@ -588,6 +579,55 @@ float calculateMars(float w) {
 	      </div>
 	    </section>
 
+	    <section>
+	      <h2>関数定義とオーバーライド</h2>
+              <div class="container">
+		<div class="col">
+<pre class="fragment">
+<code class="processing" data-trim style="font-size:90%;">
+float square(float x) {
+  return x*x;
+}
+</code>
+</pre>
+<ul style="font-size:80%;">
+  <li class="fragment">先頭のfloatは計算結果の出力の型</li>
+  <li class="fragment">()内のfloatは入力される仮引数xの型</li>
+  <li class="fragment">値を返す関数を定義</li>
+</ul>
+		</div>
+		<div class="col">
+<pre class="fragment">
+<code class="processing" data-trim style="font-size:90%;">
+void setup() {
+  size(400, 200);
+}
+</code>
+</pre>
+<ul style="font-size:80%;">
+  <li class="fragment">先頭のvoidは「計算結果の出力がない」という意味</li>
+  <li class="fragment">void は「空（から）・何もない」という意味の型</li>
+  <li class="fragment">画面に表示するだけ</li>
+  <li class="fragment">定義済みの関数の<span style="color:yellow;">オーバーライド（上書き, override）</span></li>
+</ul>
+		</div>
+	      </div>
+	    </section>	
+
+	    <section>
+	      <h2>setup(), draw(), ...</h2>
+	      <dl style="font-size:90%;">
+		<dt class="fragment">mousePressed()</dt>
+		<dd class="fragment">マウスが押されたときに呼び出される関数</dd>
+		<dt class="fragment">mouseClicked()</dt>
+		<dd class="fragment">マウスが押されて離したときに呼び出される関数</dd>
+		<dt class="fragment">keyPressed()</dt>
+		<dd class="fragment">すべてのキーに対し，キーが押されたときに呼び出される関数</dd>
+		<dt class="fragment">keyTyped()</dt>
+		<dd class="fragment">「文字として表示されるキー」が押されたときに呼び出される関数</dd>
+	      </dl>
+	    </section>
+	    
 	    <section>
               <h2>Pattern of Circles</h2>
               <div class="container">
