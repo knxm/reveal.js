@@ -63,7 +63,7 @@
 	<section>
 	  <h2>予定</h2>
 	    <h3 class="fragment">関数とは？</h3>
-	  <ol>
+	    <ol>
 	    <li class="fragment">プログラムの基本構成要素</li>
 	    <li class="fragment">複数の命令をまとめる</li>
 	    <li class="fragment">入力に対して出力</li>
@@ -77,12 +77,12 @@
 	  <p class="fragment">$X, Y:$ 集合とする．</p>
 	  <p class="fragment">$x \in X$ に対し，$y\in Y$が<span style="color:yellow">ただ1つ</span>定まる対応を</p>
 	  <p class="fragment">$y=f(x)$と書き，対応$f$を<span style="color:yellow">写像(map)</span>と呼ぶ</p>
-	  <p class="fragment">特に$Y$が数のとき，写像$f$を<span style="color:yellow">関数（函数）</span>と呼ぶ．</p>
+	  <p class="fragment">特に$Y$が数のとき，写像$f$を<span style="color:yellow">函数（関数）</span>と呼ぶ．</p>
 	  <span style="font-size:80%;">
 	  <h5 class="fragment">例<h5>
 	      <p class="fragment">$\mathbf R:$ 実数全体の集合とする</p>
-	      <p class="fragment">集合$X=\mathbf R$, $Y=\mathbf R$に対し，$f(x)=2x$で$y$を定める．</p>
-	      <p class="fragment">$f$は写像である．また，$Y=\mathbf R$は数なので，関数でもある．</p>
+	      <p class="fragment">集合$X=\mathbf R$, $Y=\mathbf R$に対し，$y=f(x)=2x$で$y$を定める．</p>
+	      <p class="fragment">$f: \mathbf{R} \to \mathbf{R}$は写像である．また，$Y=\mathbf R$は数なので，関数でもある．</p>
 	  </span>
 	</section>
 
@@ -114,11 +114,14 @@
     <p class="fragment">
       $g\circ f$を合成写像と呼ぶ．
     </p>
+    <p class="fragment">
+      $Y,\ Z$: が数の時，合成函数と呼ぶ．
+    </p>
     </span>
   </section>
 
   <section>
-    <h2>合成関数の例</h2>
+    <h2>合成函数の例</h2>
     <span style="font-size:70%;">
     <p class="fragment">$\mathbf{R}:$ 実数全体の集合</p>
     <p class="fragment">$[-1, 1]=\{z \,|\, -1 \leq z \leq 1 \}$</p>
@@ -145,7 +148,7 @@
   </section>
   
   <section>
-    <h2>合成関数の非可換性</h2>
+    <h2>合成函数の非可換性</h2>
     <div class="container">
       <div class="col">
 	<span class="fragment">
@@ -180,6 +183,59 @@
     </div>
   </section>
 
+  <section>
+    <h2>直積集合</h2>
+    <div class="container">
+      <ul>
+        <li class="fragment">$X, Y$: 集合とする．</li>
+        <li class="fragment">$X\times Y := \{(x,\ y)\ |\ x\in X, y\in Y\}$ を$X, Y$の<span style="color:yellow">直積集合</span>と呼ぶ．</li>
+        <li class="fragment" style="font-size:80%;">$X^{2} := X\times X,\ X^{3} := X\times X\times X, \ldots$とする．</li>
+        <dl>
+          <dt class="fragment">例:</dt>
+          <dl  class="fragment" style="font-size:80%;">$\mathbf{R}^{2} = \{(x,\ y)\ |\ x\in \mathbf{R},\ y\in \mathbf{R}\}$</dl>
+          <dl  class="fragment" style="font-size:80%;">$\mathbf{R}^{3} = \{(x,\ y,\ z)\ |\ x\in \mathbf{R},\ y\in \mathbf{R},\ z\in \mathbf{R}\}$</dl>
+          <dl  class="fragment" style="font-size:80%;">$\mathbf{R}^{n} = \{(x_{1},\ldots , x_{n})\ |\ x_{i}\in \mathbf{R},\ i=1, \ldots, n\}$</dl>
+        </dl>
+      </ul>
+    </div>
+  </section>
+  
+  <section>
+    <h2>多変数函数</h2>
+    <div class="container">
+      <ul>
+      <li class="fragment" style="font-size:80%;">
+        $$
+    \begin{array}{cccc}
+        f:  & \mathbf{R}^{2} & \rightarrow &\mathbf{R}\\
+      & (x, y) & \mapsto &z=f(x,\ y)\\
+    \end{array}
+      $$ を<span style="color: yellow;">2変数函数</span>と呼ぶ</li>
+      <li class="fragment" style="font-size:80%;">
+        $$
+    \begin{array}{cccc}
+        f:  & \mathbf{R}^{n} & \rightarrow &\mathbf{R}\\
+      & (x_{1},\ldots x_{n}) & \mapsto &z=f(x_{1},\ \ldots,\ x_{n})\\
+    \end{array}
+        $$ を<span style="color: yellow;">n変数函数</span>と呼ぶ</li>
+      <li class="fragment"><span style="color: yellow;">多変数函数</span>とも呼ばれる</li>
+      <li class="fragment"><span style="color: yellow;">「線形代数」</span>では多変数<span style="color: yellow;">一次函数</span>について</li>
+      <li class="fragment"><span style="color: yellow;">「解析学」</span>では多変数函数を扱う</li>
+      <li class="fragment"><span style="color: yellow;">生物資源科学は多変数函数の科学である</span></li>
+    </div>
+  </section>
+
+  <section>
+    <h2>Processingにおける多変数関数</h2>
+    <ul>
+      <li class="fragment"><span style="color: yellow;">framerate(r)</span> は1変数関数</li>
+      <li class="fragment"><span style="color: yellow;">size(w, h)</span> は2変数関数</li>
+      <li class="fragment"><span style="color: yellow;">cicle(x, y, d)</span> は3変数関数</li>
+      <li class="fragment"><span style="color: yellow;">ellipse(x, y, w, h)</span> は4変数関数</li>
+      <li class="fragment"><span style="color: yellow;">setup(){}</span> や <span style="color: yellow;">draw(){}</span>は，関数へのオーバライド (override)</li>
+      <li class="fragment">第9章では自分で関数を定義する方法を学ぶ</li>
+  </section>
+  
   <section>
     <h2>第9章 関数</h2>
     <div class="container">
