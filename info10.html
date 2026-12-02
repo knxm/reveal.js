@@ -253,7 +253,7 @@
 	<pre>
 	  <code class="python" data-trim>
 def square(x):
-  return x**2
+  return x*x
 	  </code>
 	</pre>
 	</span>
@@ -261,7 +261,7 @@ def square(x):
 	  <h4>Python （$\lambda$記法）</h4>
 	  <pre>
 	  <code class="python" data-trim>
-	    square = lambda x : x**2
+	    square = lambda x : x*x
 	  </code>
 	  </pre>
 	</span>
@@ -270,7 +270,7 @@ def square(x):
 	<pre>
 	  <code class="r" data-trim>
 square <- function(x) {
-  return(x^2)
+  return(x*x)
 }
 	  </code>
 	</pre>
@@ -618,9 +618,9 @@ void setup() {
 	      <h2>setup(), draw(), ...</h2>
 	      <dl style="font-size:90%;">
 		<dt class="fragment">mousePressed()</dt>
-		<dd class="fragment">マウスが押されたときに呼び出される関数</dd>
+		<dd class="fragment">マウスボタンが押されたときに呼び出される関数</dd>
 		<dt class="fragment">mouseClicked()</dt>
-		<dd class="fragment">マウスが押されて離したときに呼び出される関数</dd>
+		<dd class="fragment">マウスボタンが押されて離されたときに呼び出される関数</dd>
 		<dt class="fragment">keyPressed()</dt>
 		<dd class="fragment">すべてのキーに対し，キーが押されたときに呼び出される関数</dd>
 		<dt class="fragment">keyTyped()</dt>
