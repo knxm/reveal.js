@@ -221,7 +221,7 @@
 	  <div class="container">
 	    <div class="col">
 	      <h3>3. 配列の代入</h3>
-	      <h4>ひとつずつ代入</h4>
+	      <h4 class="fragment">ひとつずつ代入</h4>
 	      <pre class="fragment">
 		<code class="processing" data-trim>
 		  int[] x;  // 配列の宣言
@@ -232,13 +232,16 @@
 	      </pre>
 	    </div>
 	    <div class="col">
-	      <h3 class="fragment">同時に宣言，生成</h3>
+	      <h4 class="fragment">同時に宣言，生成</h4>
+	      <h5 class="fragment">代入は別</h5>
 	      <pre class="fragment">
 		<code class="processing" data-trim>
 		  int[] x = new int[2]
+		  x[0] = 12;
+		  x[1] = 2;
 		</code>
 	      </pre>
-	      <h3 class="fragment">一息に宣言，生成，代入</h3>
+	      <h4 class="fragment">一息に宣言，生成，代入</h4>
 	      <pre class="fragment">
 		<code class="processing" data-trim>
 		  int[] x = {12, 2}
@@ -783,10 +786,172 @@ class Star {
 		      </code>
 	      </pre>
 	    </div>
-          </span>
-        </section>
-	
-	<section>
+	  </div>
+</span>
+</section>
+
+<section>
+  <h2>mousePressed() #1</h2>
+  <div class="container">
+    <div class="col">
+      <pre>
+      	 <code class="processing" data-trim data-line-numbers="1-25|1-4|6-10|12-17|19-25" style="font-size:80%;">
+int maxCount = 10;
+float[] x = new float[maxCount];
+int currentCount = 0;
+
+void setup() {
+  size(400, 400);
+  fill(0);
+  textSize(24);
+}
+
+void draw() {
+  background(204);
+  for (int i = 0; i < currentCount; i++) {
+    text(x[i], 10, 30 * (i + 1));
+  }
+}
+
+void mousePressed() {
+  if (currentCount < maxCount) {
+    x[currentCount] = mouseX;
+    currentCount++;
+  }
+}
+	 </code>
+      </pre>
+    </div>
+    <div class="col">
+      <iframe src="p5js/stamp_circle1.html" width=400 height=400></iframe>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>mousePressed() #2</h2>
+  <div class="container">
+    <div class="col">
+      <pre>
+      	 <code class="processing" data-trim data-line-numbers="1-25|14" style="font-size:80%;">
+int maxCount = 10;
+float[] x = new float[maxCount];
+int currentCount = 0;
+
+void setup() {
+  size(400, 400);
+  fill(0);
+  textSize(24);
+}
+
+void draw() {
+  background(204);
+  for (int i = 0; i < currentCount; i++) {
+    text("x[" + i + "]=" + x[i], 10, 30 * (i + 1));
+  }
+}
+
+void mousePressed() {
+  if (currentCount < maxCount) {
+    x[currentCount] = mouseX;
+    currentCount++;
+  }
+}
+	 </code>
+      </pre>
+    </div>
+    <div class="col">
+      <iframe src="p5js/stamp_circle2.html" width=400 height=400></iframe>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>mousePressed() #3</h2>
+  <div class="container">
+    <div class="col">
+      <pre>
+      	 <code class="processing" data-trim data-line-numbers="1-25|2-3|15-16|22-23" style="font-size:80%;">
+int maxCount = 10;
+float[] x = new float[maxCount];
+float[] y = new float[maxCount];
+int currentCount = 0;
+
+void setup() {
+  size(400, 400);
+  fill(0);
+  textSize(24);
+}
+
+void draw() {
+  background(204);
+  for (int i = 0; i < currentCount; i++) {
+    text("x[" + i + "]=" + x[i], 10, 30 * (i + 1));
+    text("y[" + i + "]=" + y[i], 210, 30 * (i + 1));
+  }
+}
+
+void mousePressed() {
+  if (currentCount < maxCount) {
+    x[currentCount] = mouseX;
+    y[currentCount] = mouseY;
+    currentCount++;
+  }
+}
+	 </code>
+      </pre>
+    </div>
+    <div class="col">
+      <iframe src="p5js/stamp_circle3.html" width=400 height=400></iframe>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>mousePressed() #4</h2>
+  <div class="container">
+    <div class="col">
+      <pre>
+      	 <code class="processing" data-trim data-line-numbers="1-29|14-16|27-29" style="font-size:80%;">
+int maxCount = 10;
+float[] x = new float[maxCount];
+float[] y = new float[maxCount];
+int currentCount = 0;
+
+void setup() {
+  size(400, 400);
+  fill(0);
+  textSize(24);
+}
+
+void draw() {
+  background(204);
+  for (int i = 0; i < currentCount; i++) {
+    ellipse(x[i], y[i], 20, 20);
+  }
+}
+
+void mousePressed() {
+  if (currentCount < maxCount) {
+    x[currentCount] = mouseX;
+    y[currentCount] = mouseY;
+    currentCount++;
+  }
+}
+
+void keyPressed() {
+  currentCount = 0;
+}		     
+	 </code>
+      </pre>
+    </div>
+    <div class="col">
+      <iframe src="p5js/stamp_circle4.html" width=400 height=400></iframe>
+    </div>
+  </div>
+</section>
+
+<section>
 	  <h2>まとめ</h2>
 	  <ul>
 	    <li class="fragment">基本的なデータ構造の一種としての配列</li>
