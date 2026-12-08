@@ -22,6 +22,17 @@ function mousePressed() {
   }
 }
 
+function touchStarted() {
+  if (currentCount < maxCount) {
+    x[currentCount] = mouseX;
+    currentCount++;
+  }
+}
+
 function keyPressed() {
+  currentCount = 0;
+}
+
+function touchMoved() {
   currentCount = 0;
 }
