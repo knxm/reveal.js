@@ -717,14 +717,14 @@ class Star {
 Star[] stars = new Star[40];
 void setup() {
     size(300, 300);
-    for (int i =0; i < stars.length; i++) {
+    for (int i = 0; i < stars.length; i++) {
         stars[i] = new Star(width/2, height/2, 20);
     }
 }
 void draw() {
     background(0);
     fill(255, 255, 0);
-    for (int i=0; i < stars.length; i++) {
+    for (int i = 0; i < stars.length; i++) {
         stars[i].move(); // 各星を動かす
         stars[i].checkEdge(); // 各星と壁との反射確認
         stars[i].display(); // 各星を表示
@@ -732,7 +732,7 @@ void draw() {
 }
 
 void mousePressed() {
-    for (int i =0; i < 40; i++) {
+    for (int i = 0; i < stars.length; i++) {
         stars[i] = new Star(width/2, height/2, 20);
     }
 }
@@ -759,7 +759,7 @@ class Star {
     translate(x, y);
     rotate(a);
     beginShape();
-    for (int i=0; i < 5; i++) {
+    for (int i = 0; i < 5; i++) {
       float t = - HALF_PI + 2*i*TWO_PI/5;
       vertex(r*cos(t), r*sin(t));
     }
